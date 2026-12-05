@@ -245,6 +245,8 @@ https://pmcrohls.wns.live/hls/stream.m3u8
 https://ncdn.telewebion.ir/pooya/live/playlist.m3u8
 #EXTINF:-1 tvg-id="QuranTV.ir" tvg-name="Quran TV" group-title="Religious" tvg-language="fas" tvg-quality="1080p" tvg-country="IR",Quran TV
 https://ncdn.telewebion.ir/quran/live/playlist.m3u8
+#EXTINF:-1 tvg-id="RaheNejatTV.us" tvg-name="Rahe Nejat TV" group-title="Religious" tvg-language="fas" tvg-quality="720p" tvg-country="US",Rahe Nejat TV
+https://hls.rahenejat.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="RasoulallahTv.ir" tvg-name="RasoulallahTv" group-title="Religious" tvg-language="fas" tvg-quality="1080p" tvg-country="IR",RasoulallahTv
 https://avr.host247.net/live/rasoulallahtv/playlist.m3u8
 #EXTINF:-1 tvg-id="RazaviTV.ir" tvg-name="Razavi TV" group-title="IR" tvg-language="fas" tvg-quality="720p" tvg-country="IR",Razavi TV
