@@ -113,10 +113,6 @@ https://ic3hls.wns.live/hls/stream.m3u8
 https://ncdn.telewebion.ir/ifilm/live/playlist.m3u8
 #EXTINF:-1 tvg-id="IlkeTV.tr" tvg-name="Ilke TV" group-title="TR" tvg-language="tur;kur;zza" tvg-quality="1080p" tvg-country="TR",Ilke TV
 https://stream.ilketv.com.tr/hls/ilkecanli.m3u8
-#EXTINF:-1 tvg-id="ImamHusseinTV1.iq" tvg-name="Imam Hussein TV 1" group-title="Religious" tvg-language="fas" tvg-quality="1080p" tvg-country="IQ",Imam Hussein TV 1
-http://fa.imamhossaintv.com/live/ih1.m3u8
-#EXTINF:-1 tvg-id="ImamHusseinTV1.iq" tvg-name="Imam Hussein TV 1" group-title="Religious" tvg-language="fas" tvg-quality="1080p" tvg-country="IQ",Imam Hussein TV 1
-https://live.imamhossaintv.com/live/ih1.m3u8
 #EXTINF:-1 tvg-id="ImamHusseinTV6.iq" tvg-name="Imam Hussein TV 6" group-title="Religious" tvg-language="fas" tvg-quality="1080p" tvg-country="IQ",Imam Hussein TV 6
 http://live.imamhossaintv.com/live/ih6.m3u8
 #EXTINF:-1 tvg-id="IranInternational.uk" tvg-name="Iran International" group-title="News" tvg-language="fas" tvg-quality="720p" tvg-country="UK",Iran International
