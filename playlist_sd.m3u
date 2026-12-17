@@ -29,64 +29,10 @@ https://pemirateshls.persiana.live/hls/stream.m3u8
 https://ncdn.telewebion.ir/dena/live/playlist.m3u8
 #EXTINF:-1 tvg-id="DidgahTV.us" tvg-name="Didgah TV" group-title="News" tvg-language="fas" tvg-quality="576p" tvg-country="US",Didgah TV
 https://media.streambrothers.com:1936/8276/8276/playlist.m3u8
-#EXTINF:-1 tvg-id="EkranMovies.ir" tvg-name="Ekran Movies" group-title="Movies" tvg-language="fas" tvg-quality="576i" tvg-country="IR",Ekran Movies
-https://ca-rt.onetv.app/EkranMovies/index-0.m3u8?token=onetv202
 #EXTINF:-1 tvg-id="FX1.ir" tvg-name="FX 1" group-title="Entertainment" tvg-language="fas" tvg-quality="576i" tvg-country="IR",FX 1
 https://fxtvhls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="FX2.ir" tvg-name="FX 2" group-title="Entertainment" tvg-language="fas" tvg-quality="576i" tvg-country="IR",FX 2
 https://toonixhls.wns.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="GEM24B.tr" tvg-name="GEM 24B" group-title="Music" tvg-language="fas" tvg-quality="576i" tvg-country="TR",GEM 24B
-https://ca-rt.onetv.app/gem24b/index-0.m3u8?token=onetv202
-#EXTINF:-1 tvg-id="GEMBollywood.tr" tvg-name="GEM Bollywood" group-title="Movies" tvg-language="fas" tvg-quality="480i" tvg-country="TR",GEM Bollywood
-https://ca-rt.onetv.app/gembollywood/index-0.m3u8?token=onetv202
-#EXTINF:-1 tvg-id="GEMClassic.tr" tvg-name="GEM Classic" group-title="Classic" tvg-language="fas" tvg-quality="480i" tvg-country="TR",GEM Classic
-https://ca-rt.onetv.app/gemclassic/index-0.m3u8?token=onetv202
-#EXTINF:-1 tvg-id="GEMComedy.tr" tvg-name="GEM Comedy" group-title="Comedy" tvg-language="fas" tvg-quality="480i" tvg-country="TR",GEM Comedy
-https://ca-rt.onetv.app/gemcomedy/index-0.m3u8?token=onetv202
-#EXTINF:-1 tvg-id="GEMDrama.tr" tvg-name="GEM Drama" group-title="Movies" tvg-language="fas" tvg-quality="480i" tvg-country="TR",GEM Drama
-https://ca-rt.onetv.app/gemdrama/index-0.m3u8?token=onetv202
-#EXTINF:-1 tvg-id="GEMDramaPlus.tr" tvg-name="GEM Drama +" group-title="Movies" tvg-language="fas" tvg-quality="480i" tvg-country="TR",GEM Drama +
-https://ca-rt.onetv.app/gemdramaplus/index-0.m3u8?token=onetv202
-#EXTINF:-1 tvg-id="GEMEntertainment.tr" tvg-name="GEM Entertainment" group-title="Entertainment" tvg-language="fas" tvg-quality="576i" tvg-country="TR",GEM Entertainment
-https://ca-rt.onetv.app/gementertainment/index-0.m3u8?token=onetv202
-#EXTINF:-1 tvg-id="GEMFilm.tr" tvg-name="GEM Film" group-title="Movies" tvg-language="fas" tvg-quality="480i" tvg-country="TR",GEM Film
-https://ca-rt.onetv.app/gemfilm/index-0.m3u8?token=onetv202
-#EXTINF:-1 tvg-id="GEMFit.tr" tvg-name="GEM Fit" group-title="Sports" tvg-language="fas" tvg-quality="480i" tvg-country="TR",GEM Fit
-https://ca-rt.onetv.app/gemfit/index-0.m3u8?token=onetv202
-#EXTINF:-1 tvg-id="GEMFood.tr" tvg-name="GEM Food" group-title="Cooking" tvg-language="fas" tvg-quality="480i" tvg-country="TR",GEM Food
-https://ca-rt.onetv.app/gemfood/index-0.m3u8?token=onetv202
-#EXTINF:-1 tvg-id="GEMJunior.tr" tvg-name="GEM Junior" group-title="Kids" tvg-language="fas" tvg-quality="480i" tvg-country="TR",GEM Junior
-https://ca-rt.onetv.app/gemjunior/index-0.m3u8?token=onetv202
-#EXTINF:-1 tvg-id="GEMKids.tr" tvg-name="GEM Kids" group-title="Kids" tvg-language="fas" tvg-quality="480i" tvg-country="TR",GEM Kids
-https://ca-rt.onetv.app/gemkids/index-0.m3u8?token=onetv202
-#EXTINF:-1 tvg-id="GEMLife.tr" tvg-name="GEM Life" group-title="Lifestyle" tvg-language="fas" tvg-quality="480i" tvg-country="TR",GEM Life
-https://ca-rt.onetv.app/gemlife/index-0.m3u8?token=onetv202
-#EXTINF:-1 tvg-id="GEMMifa.tr" tvg-name="GEM Mifa" group-title="Music" tvg-language="fas" tvg-quality="576i" tvg-country="TR",GEM Mifa
-https://ca-rt.onetv.app/gemmifa/index-0.m3u8?token=onetv202
-#EXTINF:-1 tvg-id="GEMMifaPlus.tr" tvg-name="GEM Mifa +" group-title="Music" tvg-language="fas" tvg-quality="576i" tvg-country="TR",GEM Mifa +
-https://ca-rt.onetv.app/gemmifaplus/index-0.m3u8?token=onetv202
-#EXTINF:-1 tvg-id="GEMNature.tr" tvg-name="GEM Nature" group-title="Documentary" tvg-language="fas" tvg-quality="480i" tvg-country="TR",GEM Nature
-https://ca-rt.onetv.app/gemnature/index-0.m3u8?token=onetv202
-#EXTINF:-1 tvg-id="GEMOnyx.tr" tvg-name="GEM Onyx" group-title="Movies" tvg-language="fas" tvg-quality="576i" tvg-country="TR",GEM Onyx
-https://ca-rt.onetv.app/gemonyx/index-0.m3u8?token=onetv202
-#EXTINF:-1 tvg-id="GEMPixel.tr" tvg-name="GEM Pixel" group-title="Movies" tvg-language="fas" tvg-quality="576i" tvg-country="TR",GEM Pixel
-https://ca-rt.onetv.app/gempixel/index-0.m3u8?token=onetv202
-#EXTINF:-1 tvg-id="GEMPixel.tr" tvg-name="GEM Pixel" group-title="Movies" tvg-language="fas" tvg-quality="576i" tvg-country="TR",GEM Pixel
-https://glserver1.tamashaland.com/live/aBCH96886YznRbGOiqTnnQ__/stream_0.m3u8
-#EXTINF:-1 tvg-id="GEMRiver.tr" tvg-name="GEM River" group-title="Entertainment" tvg-language="fas" tvg-quality="576i" tvg-country="TR",GEM River
-https://ca-rt.onetv.app/gemriver/index-0.m3u8?token=onetv202
-#EXTINF:-1 tvg-id="GEMRiverPlus.tr" tvg-name="GEM River +" group-title="Entertainment" tvg-language="fas" tvg-quality="576i" tvg-country="TR",GEM River +
-https://ca-rt.onetv.app/gemriverplus/index-0.m3u8?token=onetv202
-#EXTINF:-1 tvg-id="GEMRubix.tr" tvg-name="GEM Rubix" group-title="Movies" tvg-language="fas" tvg-quality="576i" tvg-country="TR",GEM Rubix
-https://ca-rt.onetv.app/gemrubix/index-0.m3u8?token=onetv202
-#EXTINF:-1 tvg-id="GEMRubixPlus.tr" tvg-name="GEM Rubix +" group-title="Movies" tvg-language="fas" tvg-quality="576i" tvg-country="TR",GEM Rubix +
-https://ca-rt.onetv.app/gemrubixplus/index-0.m3u8?token=onetv202
-#EXTINF:-1 tvg-id="GEMSeriesPlus.tr" tvg-name="GEM Series +" group-title="Series" tvg-language="fas" tvg-quality="480i" tvg-country="TR",GEM Series +
-https://ca-rt.onetv.app/gemseriesplus/index-0.m3u8?token=onetv202
-#EXTINF:-1 tvg-id="GEMTV.tr" tvg-name="GEM TV" group-title="Movies" tvg-language="fas" tvg-quality="480i" tvg-country="TR",GEM TV
-https://ca-rt.onetv.app/gem/index-0.m3u8?token=onetv202
-#EXTINF:-1 tvg-id="GEMTVPlus.tr" tvg-name="GEM TV +" group-title="Movies" tvg-language="fas" tvg-quality="480i" tvg-country="TR",GEM TV +
-https://ca-rt.onetv.app/gemtvplus/index-0.m3u8?token=onetv202
 #EXTINF:-1 tvg-id="GrandCinema.tr" tvg-name="Grand Cinema" group-title="Movies" tvg-language="fas" tvg-quality="576i" tvg-country="TR",Grand Cinema
 https://gcinemahls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="ICnet1.ca" tvg-name="ICnet 1" group-title="Religious" tvg-language="fas" tvg-quality="480i" tvg-country="CA",ICnet 1
@@ -125,8 +71,6 @@ https://ncdn.telewebion.ir/kish/live/playlist.m3u8
 https://ncdn.telewebion.ir/kordestan/live/playlist.m3u8
 #EXTINF:-1 tvg-id="MahabadTV.ir" tvg-name="Mahabad TV" group-title="General" tvg-language="fas" tvg-quality="576p" tvg-country="IR",Mahabad TV
 https://ncdn.telewebion.ir/mahabad/live/playlist.m3u8
-#EXTINF:-1 tvg-id="Manoto.uk" tvg-name="Manoto" group-title="Entertainment" tvg-language="fas" tvg-quality="576i" tvg-country="UK",Manoto
-https://ca-rt.onetv.app/manototv/index-0.m3u8?token=onetv202
 #EXTINF:-1 tvg-id="MarjaeyatTVPersian.iq" tvg-name="Marjaeyat TV Persian" group-title="Religious" tvg-language="fas" tvg-quality="240p" tvg-country="IQ",Marjaeyat TV Persian
 https://livefa.marjaeyattv.com/mtv_fa/playlist.m3u8
 #EXTINF:-1 tvg-id="MetaFilmTV.ir" tvg-name="Meta Film TV" group-title="Movies" tvg-language="fas" tvg-quality="576i" tvg-country="IR",Meta Film TV
